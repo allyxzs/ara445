@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280" role="img" aria-label="Logo do ARA 445 Costura: molde de papel pardo com alfinetes alinhavando os retalhos do front e do back">
+  <rect x="14" y="34" width="252" height="212" rx="8" fill="#dcbd8f"/>
+  <rect x="30" y="50" width="220" height="180" fill="none" stroke="#8a6d3b" stroke-width="3" stroke-dasharray="10 8"/>
+  <rect x="48" y="86" width="82" height="108" fill="#3d5a80"/>
+  <path d="M48 113h82M48 140h82M48 167h82M75 86v108M103 86v108" stroke="#ffffff" stroke-opacity="0.35" stroke-width="7"/>
+  <rect x="150" y="86" width="82" height="108" fill="#4a7c59"/>
+  <path d="M168 86v108M196 86v108M224 86v108" stroke="#000000" stroke-opacity="0.22" stroke-width="9"/>
+  <line x1="140" y1="78" x2="140" y2="202" stroke="#fff7e6" stroke-width="4" stroke-dasharray="9 8"/>
+  <circle cx="140" cy="106" r="13" fill="#fff7e6" stroke="#4a7c59" stroke-width="3"/>
+  <path d="M133 106l5 5 9-11" fill="none" stroke="#4a7c59" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="140" cy="152" r="13" fill="#fff7e6" stroke="#b3392e" stroke-width="3"/>
+  <path d="M134 146l12 12M146 146l-12 12" stroke="#b3392e" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="40" y1="58" x2="58" y2="82" stroke="#777" stroke-width="3"/>
+  <circle cx="40" cy="58" r="11" fill="#b3392e"/>
+  <circle cx="36" cy="54" r="3.5" fill="#ffffff" opacity="0.75"/>
+  <line x1="240" y1="58" x2="222" y2="82" stroke="#777" stroke-width="3"/>
+  <circle cx="240" cy="58" r="11" fill="#2e6da4"/>
+  <circle cx="236" cy="54" r="3.5" fill="#ffffff" opacity="0.75"/>
+  <rect x="0" y="0" width="280" height="22" fill="#f2c94c"/>
+  <path d="M20 22V8M60 22V4M100 22V8M140 22V4M180 22V8M220 22V4M260 22V8" stroke="#5b4a1f" stroke-width="3"/>
+  <text x="140" y="222" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#4a3520">445</text>
+</svg>
